@@ -1,5 +1,5 @@
 # Einführung
-Vector3D führt eine erweiternde Bewegungsmechanik in Minecraft ein. Diese erlaubt neben dem Vanilla Sprung, einen Doppelsprung, Dash, Wall Run und vieles mehr. Vector3D ist in **2 Versionen** getrennt. Die Free-Version und die normale Version.
+Vector3D führt eine erweiternde Bewegungsmechanik in Minecraft ein. Diese erlaubt neben dem Vanilla Sprung, einen Doppelsprung, Dash, Wall Run und vieles mehr.
 
 # Bewegungsmechaniken
 ## Preview Videolink
